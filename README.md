@@ -12,15 +12,41 @@ The project focuses on combining frontend development, backend programming, data
 
 ##  Technologies Used
 
-| Technology     | Purpose |
-| HTML5          | Website structure |
-| CSS3           | Styling and responsive design |
-| JavaScript     | Frontend interactions |
-| Python         | Backend programming |
-| Flask          | Web application framework |
-|MySQL/TiDBCloud | Database management |
-| Git & GitHub   | Version control and source code management |
-| Render         | Cloud hosting and deployment |
+Technology
+
+Purpose
+
+HTML5
+
+Website structure
+
+CSS3
+
+Styling and responsive design
+
+JavaScript
+
+Frontend interactions
+
+Python
+
+Backend programming
+
+Flask
+
+Web application framework
+
+MySQL / TiDB Cloud
+
+Database management
+
+Git & GitHub
+
+Version control and source code management
+
+Render
+
+Cloud hosting and deployment
 
 ## How I Built This Project
 
