@@ -1,0 +1,4 @@
+__pycache__/\n*.py[cod]\n.venv/\nvenv/\n.env\n.pytest_cache/\n.DS_Store\n.env
+.venv/
+__pycache__/
+*.pyc
