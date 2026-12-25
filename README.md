@@ -10,8 +10,6 @@ The website provides a platform to present my cybersecurity background and allow
 
 The project focuses on combining frontend development, backend programming, database integration, and cloud deployment.
 
-##  Technologies Used
-
 
 ##  Technologies Used
 
