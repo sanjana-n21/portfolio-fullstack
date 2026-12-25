@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanjana's cybersecurity portfolio — projects, skills and learning journey.">
+  <meta name="theme-color" content="#090812">
+  <title>Sanjana | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Sanjana home">S<span>.</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a class="nav-contact" href="#contact">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> CYBERSECURITY STUDENT <span class="eyebrow-line"></span> BENGALURU, INDIA</p>
+        <h1>Curious mind.<br><span class="gradient-text">Security-first</span><br>thinking.</h1>
+        <p class="hero-intro">Hey, I'm <strong>Sanjana</strong> — a cybersecurity student exploring the worlds of digital security, programming and digital forensics.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><i></i> Learning. Building. Securing.</span>
+          <span class="mono">PORTFOLIO / 2026</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative cybersecurity interface">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="scan-ring"><div class="scan-core"><span class="core-bracket">[</span><span class="core-lock">⌑</span><span class="core-bracket">]</span></div></div>
+        <div class="visual-label label-top"><span class="tiny-square"></span> SYSTEM STATUS <b>ONLINE</b></div>
+        <div class="visual-label label-bottom"><span class="mono">01 / 04</span> &nbsp; ALWAYS LEARNING</div>
+        <div class="crosshair crosshair-a">+</div><div class="crosshair crosshair-b">+</div>
+      </div>
+      <div class="hero-side-note mono">SCROLL TO EXPLORE&nbsp; ↓</div>
+    </section>
+
+    <section class="about section-wrap section-block" id="about">
+      <div class="section-heading"><span class="section-index">01</span><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Behind the <span class="gradient-text">terminal.</span></h2></div></div>
+      <div class="about-grid">
+        <p class="about-lead">I enjoy understanding how technology works — and more importantly, how to make it safer.</p>
+        <div class="about-detail">
+          <p>I'm currently pursuing a <strong>BCA in Cybersecurity</strong>. I'm building my foundations in programming, databases, networking and Linux while exploring practical security concepts in controlled lab environments.</p>
+          <p>I'm especially interested in <strong>cybersecurity, digital forensics and security engineering</strong>. My goal is to keep learning by building, experimenting and documenting what I discover.</p>
+          <div class="about-tags"><span>Curiosity-driven</span><span>Hands-on learner</span><span>Security mindset</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-wrap section-block" id="skills">
+      <div class="section-heading"><span class="section-index">02</span><div><p class="eyebrow">MY TOOLKIT</p><h2>Skills & <span class="gradient-text">technologies.</span></h2></div></div>
+      <p class="section-subtitle">The tools and concepts I'm learning and practising. This list will grow as I do.</p>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="card-number">01 / CODE</span><div class="skill-icon">⌘</div><h3>Programming</h3><p>Python · C </p></article>
+        <article class="skill-card"><span class="card-number">02 / DATA</span><div class="skill-icon">▤</div><h3>Databases</h3><p>SQL · Relational databases · RDBMS</p></article>
+        <article class="skill-card"><span class="card-number">03 / SYSTEMS</span><div class="skill-icon">⌁</div><h3>Systems & Networking</h3><p>Linux · TCP/IP ·OSI Model · DNS · SSH · Networking fundamentals</p></article>
+        <article class="skill-card"><span class="card-number">04 / SECURITY</span><div class="skill-icon">⛨</div><h3>Security fundamentals</h3><p>Burp Suite · OWASP concepts · Web security labs</p></article>
+      </div>
+    </section>
+
+
+<!-- CERTIFICATIONS -->
+<section class="certifications section-wrap section-block" id="certifications">
+
+  <div class="section-heading">
+    <span class="section-index">03</span>
+    <div>
+      <p class="eyebrow">MY ACHIEVEMENTS</p>
+      <h2>My <span class="gradient-text">certifications.</span></h2>
+    </div>
+  </div>
+
+  <p class="section-subtitle">
+    Certifications and courses I've completed as I continue
+    building my knowledge in cybersecurity and technology.
+  </p>
+
+  <div class="certificate-grid">
+
+    <article class="certificate-card">
+      <div class="certificate-top">
+        <span class="card-number">01 / CERTIFICATE</span>
+        <span class="certificate-icon">✧</span>
+      </div>
+
+      <h3>Synchrotech</h3>
+
+      <p>
+        Professional certification and learning achievement.
+      </p>
+
+      <a
+        class="certificate-link"
+        href="https://www.icloud.com/iclouddrive/0f9khyiFrk-ngfuP_XLgcocwA"
+        target="_blank"
+        rel="noopener noreferrer">
+        View Certificate <span>↗</span>
+      </a>
+    </article>
+
+    <article class="certificate-card">
+      <div class="certificate-top">
+        <span class="card-number">02 / CERTIFICATE</span>
+        <span class="certificate-icon">✧</span>
+      </div>
+
+      <h3>Cybersecurity Essentials</h3>
+
+      <p>
+        Certificate demonstrating foundational cybersecurity knowledge.
+      </p>
+
+      <a
+        class="certificate-link"
+        href="https://www.icloud.com/iclouddrive/09b1rmHOKJlnLpindhHYUNnlQ"
+        target="_blank"
+        rel="noopener noreferrer">
+        View Certificate <span>↗</span>
+      </a>
+    </article>
+
+  </div>
+</section>
+
+
+    
+    <section class="projects section-wrap section-block" id="projects">
+      <div class="section-heading"><span class="section-index">04</span><div><p class="eyebrow">SELECTED WORK</p><h2>Projects in <span class="gradient-text">progress.</span></h2></div></div>
+      <p class="section-subtitle">A collection of projects I'm building as I develop my skills. I'll keep adding practical work, experiments and write-ups here.</p>
+      <div class="project-list">
+        <article class="project-card"><div class="project-top"><span class="project-type">01 / PERSONAL WEBSITE</span><span class="project-arrow">↗</span></div><h3>Cybersecurity Portfolio Website</h3><p>This website which you're on right now is my first web development project,a responsive portfolio showcasing my cybersecurity learning journey, technical skills and certifications. Built with HTML, CSS and JavaScript.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Web development</span></div><span class="project-status">COMPLETED</span></article>
+        <article class="project-card"><div class="project-top"><span class="project-type">02 / PROGRAMMING</span><span class="project-arrow">↗</span></div><h3>Python Security Toolkit</h3><p>A planned collection of small Python scripts to practise automation, file handling and basic security-related tasks.</p><div class="project-tags"><span>Python</span><span>Automation</span><span>CLI</span></div><span class="project-status">PLANNED</span></article>
+        <article class="project-card"><div class="project-top"><span class="project-type">03 / NETWORKING</span><span class="project-arrow">↗</span></div><h3>Networking Notes & Labs</h3><p>Clear notes and practical exercises covering IP addressing, private ranges, ports and core networking concepts.</p><div class="project-tags"><span>TCP/IP</span><span>Linux</span><span>Documentation</span></div><span class="project-status">IN PROGRESS</span></article>
+      </div>
+    </section>
+
+    <section class="journey section-wrap section-block" id="journey">
+      <div class="section-heading"><span class="section-index">05</span><div><p class="eyebrow">CURRENT FOCUS</p><h2>The learning <span class="gradient-text">journey.</span></h2></div></div>
+      <div class="journey-line">
+        <div class="journey-item"><span class="journey-marker"></span><p class="mono journey-date">CURRENTLY</p><div><h3>BCA — Cybersecurity</h3><p>Building strong foundations in programming, databases, mathematics and computer systems.</p></div></div>
+        <div class="journey-item"><span class="journey-marker"></span><p class="mono journey-date">NEXT UP</p><div><h3>Hands-on security practice</h3><p>Developing practical skills through guided labs, write-ups and beginner projects.</p></div></div>
+        <div class="journey-item"><span class="journey-marker"></span><p class="mono journey-date">LONG-TERM GOAL</p><div><h3>Security engineering</h3><p>Growing towards a career designing, building and improving secure systems.</p></div></div>
+      </div>
+    </section>
+
+    
+  </main>
+<section class="contact section-wrap section-block" id="contact">
+  <p class="eyebrow">06 / CONTACT</p>
+  <h2>Get in <span class="gradient-text">touch.</span></h2>
+  <p>Let's connect and explore opportunities in cybersecurity!</p>
+
+  <div class="contact-card">
+    <p><strong>Name:</strong> Sanjana N.</p>
+    <p><strong>Email:</strong> <a href="mailto:bhavanansanjana@gmail.com">bhavanansanjana@gmail.com</a></p>
+    <p><strong>Location:</strong> Bengaluru, India</p>
+    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/sanjana-n-958208368?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer">View LinkedIn Profile</a></p>
+    <p><strong>GitHub:</strong> <a href="https://github.com/sanjana-n21" target="_blank" rel="noopener noreferrer">View GitHub Profile</a></p>
+  </div>
+</section>
+```html
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+    <div class="contact-container">
+
+        <h2>Get In Touch</h2>
+        <p>Have a question or want to connect? Send me a message!</p>
+
+        <!-- Flask flash messages -->
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="flash-message {{ category }}">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <form action="{{ url_for('contact') }}" method="POST">
+
+          <input type="hidden" name="csrf_token" 
+          value="{{ csrf_token() }}">
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name"
+                       maxlength="100" required
+                       placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email"
+                       maxlength="254" required
+                       placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject"
+                       maxlength="200"
+                       placeholder="Enter subject">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                          maxlength="3000" required
+                          placeholder="Write your message..."></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </div>
+</section>
+``` 
+</body>
+</html>
