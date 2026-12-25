@@ -1,10 +1,10 @@
 # 🛡️ Sanjana N – Cybersecurity Portfolio
 
-A personal cybersecurity portfolio website developed as a project to showcase my technical skills, certifications, projects, and learning journey in cybersecurity.
+A personal cybersecurity portfolio website developed to showcase my technical skills, certifications, projects, and learning journey in cybersecurity.
 
 This project started as a frontend portfolio and was later developed into a full-stack web application with a Python backend and a MySQL-compatible database.
 
-##  Project Overview
+## 🚀 Project Overview
 
 The website provides a platform to present my cybersecurity background and allows visitors to contact me through a functional contact form.
 
@@ -12,43 +12,17 @@ The project focuses on combining frontend development, backend programming, data
 
 ##  Technologies Used
 
-Technology
 
-Purpose
+ HTML5 :Website structure 
+ CSS3  : Styling and responsive design 
+ JavaScript: Frontend interactions 
+ Python: Backend programming 
+ Flask : Web application framework 
+ MySQL / TiDB Cloud : Database management 
+ Git & GitHub : Version control and source code management 
+ Render : Cloud hosting and deployment 
 
-HTML5
-
-Website structure
-
-CSS3
-
-Styling and responsive design
-
-JavaScript
-
-Frontend interactions
-
-Python
-
-Backend programming
-
-Flask
-
-Web application framework
-
-MySQL / TiDB Cloud
-
-Database management
-
-Git & GitHub
-
-Version control and source code management
-
-Render
-
-Cloud hosting and deployment
-
-## How I Built This Project
+##  How I Built This Project
 
 1. **Frontend Development:** Created a single-page portfolio using HTML, CSS, and JavaScript, with a dark cyberpunk-inspired design.
 2. **Backend Integration:** Used Python and Flask to handle server-side operations and process contact form submissions.
@@ -77,7 +51,7 @@ When a visitor submits the contact form, Flask processes the information and sto
 
 **Portfolio:** https://portfolio-fullstack-sa4a.onrender.com/
 
-## What I Learned
+##  What I Learned
 
 Through this project, I gained practical experience in:
 
@@ -89,12 +63,6 @@ Through this project, I gained practical experience in:
 - Deploying a full-stack application using Render.
 - Debugging frontend, backend, and database integration issues.
 
-##  Future Improvements
-
-- Email notifications for new contact form submissions.
-- Improved input validation and security.
-- Additional cybersecurity projects and practical labs.
-- Enhanced website analytics.
 
 ##  Developer
 
