@@ -13,15 +13,18 @@ The project focuses on combining frontend development, backend programming, data
 ##  Technologies Used
 
 
- HTML5 :Website structure 
- CSS3  : Styling and responsive design 
- JavaScript: Frontend interactions 
- Python: Backend programming 
- Flask : Web application framework 
- MySQL / TiDB Cloud : Database management 
- Git & GitHub : Version control and source code management 
- Render : Cloud hosting and deployment 
+##  Technologies Used
 
+- **HTML5** – Website structure
+- **CSS3** – Styling and responsive design
+- **JavaScript** – Frontend interactions
+- **Python** – Backend programming
+- **Flask** – Web application framework
+- **MySQL / TiDB Cloud** – Database management
+- **Git & GitHub** – Version control and source code management
+- **Render** – Cloud hosting and deployment
+- **VS Code** – Development environment
+- 
 ##  How I Built This Project
 
 1. **Frontend Development:** Created a single-page portfolio using HTML, CSS, and JavaScript, with a dark cyberpunk-inspired design.
