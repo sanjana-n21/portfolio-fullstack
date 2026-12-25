@@ -51,6 +51,7 @@ When a visitor submits the contact form, Flask processes the information and sto
 ## 🌐 Live Website
 
 **Portfolio:** https://portfolio-fullstack-sa4a.onrender.com/
+**Note:** Hosted on render's free tier;initial load may take up to 50sec if inactive
 
 ##  What I Learned
 
